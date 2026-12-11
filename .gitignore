@@ -1,0 +1,135 @@
+# ==========================================
+# Inventra - Git Ignore Configuration
+# ==========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+credentials.json
+service-account*.json
+
+# C++ build artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.dylib
+
+# C++ package management
+vcpkg_installed/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+dist/
+.vercel/
+
+# React Native and Expo
+.expo/
+.expo-shared/
+*.apk
+*.aab
+*.ipa
+
+# Android
+.gradle/
+local.properties
+
+# iOS
+Pods/
+DerivedData/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+database/backups/
+
+# Logs and testing
+logs/
+*.log
+coverage/
+test-results/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+.cache/
+compose-demo/azdevops-agent/agent.tar.gz
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# VS Code Server
+.vscode-server/
+
+# Operating system and browser files
+.DS_Store
+.cache/
+snap/
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+build/
+dist/
+*.tar.gz
+
+# Logs
+*.log
+
+# Downloaded runtimes and executables
+myagent/externals/
+/jfrog
+
+# Nested empty GitHub clone
+/Inventra/
